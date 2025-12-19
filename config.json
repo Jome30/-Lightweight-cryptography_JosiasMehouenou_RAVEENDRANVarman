@@ -1,0 +1,43 @@
+{
+  "benchmark": {
+    "iterations": 100,
+    "warmup_iterations": 10,
+    "test_data_sizes": [10, 64, 128, 256, 512, 1024],
+    "output_format": ["json", "csv"]
+  },
+  "algorithms": {
+    "enabled": [
+      "ASCON",
+      "PRESENT",
+      "Trivium",
+      "Grain",
+      "MICKEY",
+      "SPECK",
+      "SIMON",
+      "CHASKEY",
+      "PHOTON",
+      "SPONGENT"
+    ],
+    "key_sizes": {
+      "default": 128,
+      "ASCON": 128,
+      "PRESENT": 80,
+      "Trivium": 80,
+      "Grain": 80,
+      "MICKEY": 80,
+      "SPECK": 128,
+      "SIMON": 128
+    }
+  },
+  "test_scenario": {
+    "type": "ultrasonic_sensor",
+    "num_frames": 1000,
+    "frame_size": 10
+  },
+  "docker": {
+    "image": "python:3.11-slim",
+    "memory_limit": "2g",
+    "cpu_limit": "2"
+  }
+}
+

@@ -1,0 +1,25 @@
+# Bibliothèques de cryptographie légère
+pycryptodome==3.19.0
+cryptography==41.0.7
+
+# Bibliothèques pour benchmark
+numpy==1.24.3
+pandas==2.0.3
+matplotlib==3.7.2
+seaborn==0.12.2
+
+# Bibliothèques pour timing et profiling
+psutil==5.9.5
+memory-profiler==0.61.0
+
+# Bibliothèques pour tests
+pytest==7.4.0
+pytest-benchmark==4.0.0
+
+# Bibliothèques pour visualisation
+plotly==5.17.0
+
+# Implémentations spécifiques (si disponibles via pip)
+# ascon-python (si disponible)
+# pycryptodomex (alternative)
+

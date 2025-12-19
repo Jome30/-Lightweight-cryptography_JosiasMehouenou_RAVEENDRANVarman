@@ -1,0 +1,3 @@
+# Ce fichier permet de garder le dossier results dans git
+# Les fichiers de résultats seront ignorés par .gitignore
+
